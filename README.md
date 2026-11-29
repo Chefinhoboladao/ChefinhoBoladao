@@ -13,4 +13,4 @@ Estudante do curso **Técnico em Desenvolvimento de Sistemas** no Senac São Pau
 
 Meus projetos do curso estão reunidos em um só lugar:
 
-**[Portfólio do curso](https://github.com/Chefinhoboladao/portifolio-senac)**: HTML e CSS, JavaScript, orientação a objetos e uma *skill* de IA
+**[Portfólio do curso](https://github.com/marcelo-cferreira/portfolio-senac)**: HTML e CSS, JavaScript, orientação a objetos e uma *skill* de IA
