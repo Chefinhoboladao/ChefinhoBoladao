@@ -9,9 +9,8 @@ Estudante do curso **Técnico em Desenvolvimento de Sistemas** no Senac São Pau
 - Banco de dados com SQL
 - Git e GitHub
 
-## Projetos
+## Portfólio do curso
 
-- [Portfólio do curso](https://github.com/Chefinhoboladao/portifolio-senac): exercícios de HTML, CSS, JavaScript e orientação a objetos
-- [Consultório Odontológico](https://github.com/Chefinhoboladao/Consultorio-Odontologico): fila de pacientes com prioridade para urgências
-- [UC2 — Repo Intelligence Agent](https://github.com/Chefinhoboladao/UC2): *skill* de IA para documentar repositórios
-- [BugsLife](https://github.com/Chefinhoboladao/BugsLife): prática de correção de bugs em JavaScript
+Tudo o que fiz no curso até agora está reunido em um só lugar:
+
+**[Portfólio do curso](https://github.com/Chefinhoboladao/portifolio-senac)**: HTML e CSS, JavaScript, orientação a objetos e uma *skill* de IA
